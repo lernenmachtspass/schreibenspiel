@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-18T11:42:36.595110+00:00",
+  "generated_at": "2026-11-21T11:01:59.941929+00:00",
   "site": "schreibenspiel",
   "metric": "pageviews",
-  "total_pageviews": 7,
+  "total_pageviews": 8,
   "locations": [
     {
       "code": "DE",
       "name": "Germany",
-      "count": 7
+      "count": 8
     }
   ],
   "unmapped_location_names": [],
   "period_start": "2000-01-01T00:00:00Z",
-  "period_end": "2026-11-18T11:00:00+00:00"
+  "period_end": "2026-11-21T11:00:00+00:00"
 }
